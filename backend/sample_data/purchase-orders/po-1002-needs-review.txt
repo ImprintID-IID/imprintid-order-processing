@@ -1,0 +1,5 @@
+PO Number: PO-1002
+Ship To: 200 Sample Street, Springfield, IL 62701
+
+Item No | Description | Color | Size | Qty | Unit Price
+DEMO-1001 | Classic Cotton T-Shirt | Midnight | L | 24 | 6.40

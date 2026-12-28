@@ -1,0 +1,23 @@
+# Secrets and customer documents never belong in the repository
+.env
+.env.*
+!.env.example
+!.env.production.example
+backend/var/
+/data/
+*.dump
+*.sql.gz
+*.pem
+*.key
+
+# Tools and builds
+.venv/
+node_modules/
+dist/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+.idea/
+.vscode/

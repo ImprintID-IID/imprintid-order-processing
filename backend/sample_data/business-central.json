@@ -1,0 +1,73 @@
+{
+  "customers": [
+    {"number": "DEMO-C1001", "name": "Northwind Sample Events", "email": "orders@northwind.example"},
+    {"number": "DEMO-C1002", "name": "Bluebird Sample Bank", "email": "purchasing@bluebird.example"},
+    {"number": "DEMO-C1003", "name": "Cedar Valley Sample Schools", "email": "supplies@cedarvalley.example"},
+    {"number": "DEMO-C1004", "name": "Harbor Sample Logistics", "email": "office@harbor.example"},
+    {"number": "DEMO-C1005", "name": "Harbor Sample Marine", "email": "office@harbor.example"}
+  ],
+  "items": [
+    {"number": "DEMO-1001", "description": "Classic Cotton T-Shirt", "vendor": "IID", "vendor_item_no": "TS-500", "unit_price": "6.40", "variants": [
+      {"code": "NAV-S", "description": "Navy / S"},
+      {"code": "NAV-M", "description": "Navy / M"},
+      {"code": "NAV-L", "description": "Navy / L"},
+      {"code": "NAV-XL", "description": "Navy / XL"},
+      {"code": "NAV-2XL", "description": "Navy / 2XL"},
+      {"code": "BLA-S", "description": "Black / S"},
+      {"code": "BLA-M", "description": "Black / M"},
+      {"code": "BLA-L", "description": "Black / L"},
+      {"code": "BLA-XL", "description": "Black / XL"},
+      {"code": "BLA-2XL", "description": "Black / 2XL"},
+      {"code": "WHI-S", "description": "White / S"},
+      {"code": "WHI-M", "description": "White / M"},
+      {"code": "WHI-L", "description": "White / L"},
+      {"code": "WHI-XL", "description": "White / XL"},
+      {"code": "WHI-2XL", "description": "White / 2XL"},
+      {"code": "ROY-S", "description": "Royal / S"},
+      {"code": "ROY-M", "description": "Royal / M"},
+      {"code": "ROY-L", "description": "Royal / L"},
+      {"code": "ROY-XL", "description": "Royal / XL"},
+      {"code": "ROY-2XL", "description": "Royal / 2XL"}
+    ]},
+    {"number": "DEMO-1002", "description": "Fleece Pullover Hoodie", "vendor": "IID", "vendor_item_no": "HD-210", "unit_price": "18.75", "variants": [
+      {"code": "NAV-S", "description": "Navy / S"},
+      {"code": "NAV-M", "description": "Navy / M"},
+      {"code": "NAV-L", "description": "Navy / L"},
+      {"code": "NAV-XL", "description": "Navy / XL"},
+      {"code": "NAV-2XL", "description": "Navy / 2XL"},
+      {"code": "BLA-S", "description": "Black / S"},
+      {"code": "BLA-M", "description": "Black / M"},
+      {"code": "BLA-L", "description": "Black / L"},
+      {"code": "BLA-XL", "description": "Black / XL"},
+      {"code": "BLA-2XL", "description": "Black / 2XL"},
+      {"code": "GRA-S", "description": "Gray / S"},
+      {"code": "GRA-M", "description": "Gray / M"},
+      {"code": "GRA-L", "description": "Gray / L"},
+      {"code": "GRA-XL", "description": "Gray / XL"},
+      {"code": "GRA-2XL", "description": "Gray / 2XL"}
+    ]},
+    {"number": "DEMO-2001", "description": "Click Ballpoint Pen", "vendor": "USPP", "vendor_item_no": "PN-10", "unit_price": "0.62", "variants": [
+      {"code": "BLU", "description": "Blue"},
+      {"code": "BLA", "description": "Black"},
+      {"code": "RED", "description": "Red"}
+    ]},
+    {"number": "DEMO-2002", "description": "Spiral Notebook 5x7", "vendor": "USPP", "vendor_item_no": "NB-57", "unit_price": "2.35", "variants": [
+      {"code": "BLA", "description": "Black"},
+      {"code": "GRE", "description": "Green"}
+    ]},
+    {"number": "DEMO-3001", "description": "Stainless Tumbler 20 oz", "vendor": "XBRANDS", "vendor_item_no": "TB-20", "unit_price": "9.80", "variants": [
+      {"code": "SIL", "description": "Silver"},
+      {"code": "BLA", "description": "Black"},
+      {"code": "WHI", "description": "White"}
+    ]},
+    {"number": "DEMO-4001", "description": "Canvas Tote Bag", "vendor": "China", "vendor_item_no": "TT-88", "unit_price": "2.10", "variants": [
+      {"code": "NAT", "description": "Natural"},
+      {"code": "BLA", "description": "Black"}
+    ]},
+    {"number": "DEMO-5001", "description": "Lanyard 3/4 inch", "vendor": "Mango", "vendor_item_no": "LY-34", "unit_price": "0.95", "variants": [
+      {"code": "NAV", "description": "Navy"},
+      {"code": "RED", "description": "Red"},
+      {"code": "WHI", "description": "White"}
+    ]}
+  ]
+}

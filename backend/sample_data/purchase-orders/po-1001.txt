@@ -1,0 +1,5 @@
+PO Number: PO-1001
+Ship To: 200 Sample Street, Springfield, IL 62701
+
+Item No | Description | Color | Size | Qty | Unit Price
+DEMO-1001 | Classic Cotton T-Shirt | Navy | L | 24 | 6.40
